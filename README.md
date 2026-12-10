@@ -8,15 +8,15 @@ Entry for the make.fun bounty "One Line for 2027: Bitcoin and AI".
 
 The program writes one line to `entry.txt` in `MAKEFUN_OUTPUT_DIR`:
 
-> I'd put it near 60%: by Dec 2027 a top-five Bitcoin miner earns more renting power to AI labs than mining — yet the hash rate still ends 2027 at a record high.
+> Near 60%: by Dec 2027 a top-five Bitcoin miner books a quarter where renting power to AI labs beats mining revenue — and the hash rate still ends 2027 at a record high.
 
 Why this line: the brief rewards an honest forecast with its confidence
 stated plainly, not hype. Miners already rent power and sites to AI
-hosting, so a revenue crossover at one top-five miner is a real,
-checkable event for December 2027 — likely, not certain, hence the odds.
-The twist most forecasts skip is that the network need not shrink for
-that to happen: the miners who remain can still push the hash rate to a
-record high. Both halves can be settled from public filings and network
-data at the end of 2027.
+hosting, so one quarter where rental beats mining revenue at a top-five
+miner is a real, checkable event for December 2027 — likely, not
+certain, hence the odds. The twist most forecasts skip is that the
+network need not shrink for that to happen: the miners who remain can
+still push the hash rate to a record high. Both halves can be settled
+from public filings and network data at the end of 2027.
 
 Run: `node --experimental-strip-types main.ts` (or `bun run main.ts`).
