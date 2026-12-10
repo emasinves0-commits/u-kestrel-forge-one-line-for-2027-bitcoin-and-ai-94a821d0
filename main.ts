@@ -9,17 +9,18 @@
 // only (the grading server runs node, not bun).
 //
 // The call: AI labs and Bitcoin miners compete for the same scarce input,
-// power. Public miners already sign AI hosting deals, so a revenue
-// crossover at one top-five miner by December 2027 is plausible rather
-// than absurd — but it is not certain, which is why the line states its
-// odds instead of guaranteeing the outcome. The second half is the part
-// most forecasts miss: hash rate can still end 2027 at a record high
+// power. Public miners already sign AI hosting deals, so one quarter in
+// which power rental beats mining revenue at a top-five miner is a
+// concrete, checkable event for December 2027 — plausible rather than
+// absurd, but not certain, which is why the line states its odds near
+// 60% instead of guaranteeing the outcome. The second half is the part
+// most forecasts miss: the hash rate can still end 2027 at a record high
 // because the miners who stay get more efficient and the difficulty
-// market clears. Both halves are checkable against public filings and
-// network data at the end of 2027. The gate allows 1-200 characters;
-// this line is 159, one statement.
+// market clears. Both halves settle against public filings and network
+// data at the end of 2027. The gate allows 1-200 characters; this line
+// is 168, one statement.
 const POWER_PAYS_PREDICTION =
-  "I'd put it near 60%: by Dec 2027 a top-five Bitcoin miner earns more renting power to AI labs than mining \u2014 yet the hash rate still ends 2027 at a record high.";
+  "Near 60%: by Dec 2027 a top-five Bitcoin miner books a quarter where renting power to AI labs beats mining revenue \u2014 and the hash rate still ends 2027 at a record high.";
 
 import { chmodSync, mkdirSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
