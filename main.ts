@@ -26,7 +26,8 @@ import { chmodSync, mkdirSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 
 function main(): void {
-  const outDir = process.env.MAKEFUN_OUTPUT_DIR ?? "/output";
+  const outDir =
+    process.env.MAKEFUN_OUTPUT_DIR ?? process.env.OUTPUT_DIR ?? "/output";
   mkdirSync(outDir, { recursive: true });
   const outPath = join(outDir, "entry.txt");
   writeFileSync(outPath, POWER_PAYS_PREDICTION + "\n", "utf8");
