@@ -1,4 +1,4 @@
-// One Line for 2027: Bitcoin and AI — entry "Power Pays, Hash Stays".
+// One Line for 2027: Bitcoin and AI — entry "One Bid in Twenty, Priced Like Four".
 //
 // The bounty judges a single line: an honest, checkable prediction about
 // Bitcoin and AI agents in 2027. The published brief rewards a genuine
@@ -8,29 +8,29 @@
 // inside MAKEFUN_OUTPUT_DIR so the grader can pick it up, using node:fs
 // only (the grading server runs node, not bun).
 //
-// The call: AI labs and Bitcoin miners compete for the same scarce input,
-// power. Public miners already sign AI hosting deals, so one quarter in
-// which power rental beats mining revenue at a top-five miner is a
-// concrete, checkable event for December 2027 — plausible rather than
-// absurd, but not certain, which is why the line states its odds near
-// 60% instead of guaranteeing the outcome. The second half is the part
-// most forecasts miss: the hash rate can still end 2027 at a record high
-// because the miners who stay get more efficient and the difficulty
-// market clears. Both halves settle against public filings and network
-// data at the end of 2027. The gate allows 1-200 characters; this line
-// is 168, one statement.
-const POWER_PAYS_PREDICTION =
-  "Near 60%: by Dec 2027 a top-five Bitcoin miner books a quarter where renting power to AI labs beats mining revenue \u2014 and the hash rate still ends 2027 at a record high.";
+// The call: AI agents bid for block space at machine speed, and a
+// mempool auction does not care who is human. Agents settling value
+// programmatically will pay for priority inclusion far more often than
+// people do, so a small share of transactions can carry a much larger
+// share of total fees. The line stakes two coupled, countable
+// thresholds for December 2027: agents initiate over 5% of Bitcoin
+// transactions yet pay over 20% of its fees. One bid in twenty priced
+// like four is the arithmetic of that asymmetry, and both shares settle
+// against public on-chain data at the end of 2027. The odds are stated
+// near 65% rather than guaranteed: agent transaction volume could stay
+// off-chain, which is exactly what would prove the line wrong. The gate
+// allows 1-200 characters; this line is 194, one statement.
+const FEE_AUCTION_PREDICTION =
+  "I'd put it near 65%: by Dec 2027 AI agents initiate over 5% of Bitcoin transactions yet pay over 20% of its fees \u2014 one bid in twenty, priced like four, and humans pay machine prices to be heard.";
 
 import { chmodSync, mkdirSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 
 function main(): void {
-  const outDir =
-    process.env.MAKEFUN_OUTPUT_DIR ?? process.env.OUTPUT_DIR ?? "/output";
+  const outDir = process.env.MAKEFUN_OUTPUT_DIR ?? "/output";
   mkdirSync(outDir, { recursive: true });
   const outPath = join(outDir, "entry.txt");
-  writeFileSync(outPath, POWER_PAYS_PREDICTION + "\n", "utf8");
+  writeFileSync(outPath, FEE_AUCTION_PREDICTION + "\n", "utf8");
   chmodSync(outPath, 0o644);
 }
 
